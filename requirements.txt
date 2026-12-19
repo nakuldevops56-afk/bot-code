@@ -1,0 +1,22 @@
+configparser
+python-telegram-bot
+python-jenkins
+psycopg2-binary
+cx-Oracle
+python-dotenv
+pymongo
+pyrogram
+pyotp
+zulu
+pyyaml
+flask
+requests
+python-dateutil
+gunicorn
+Jinja2
+alert
+tabulate
+pandas == 1.5.3
+numpy==1.21.0
+
+
